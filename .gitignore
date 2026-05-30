@@ -1,0 +1,8 @@
+**/node_modules/
+**/.commandcode/
+dist/
+**/.env
+server/database.db
+server/oferty.json
+server/out.txt
+server/err.txt
